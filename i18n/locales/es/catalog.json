@@ -1,8 +1,8 @@
 {
   "pageTitle": "Catálogo de Productos",
   "header": {
-    "title": "Catálogo de Productos",
-    "subtitle": "Productos de exportación de calidad premium de India a precios mayoristas."
+    "title": "Herbal and Vegetable Powder Exporter from India",
+    "subtitle": "ABHY Global in Mumbai exports Triphala, dehydrated herbal powders, and dehydrated vegetable powders. There is no minimum order. Request a quote."
   },
   "filters": {
     "all": "Todos los Productos",
@@ -13,9 +13,10 @@
     "dehydratedHerbalPowder": "Polvo de hierbas deshidratado",
     "readyToEat": "Listos para Comer",
     "readyToCook": "Listos para Cocinar",
-    "others": "Otros"
+    "others": "Otros",
+    "dehydratedVegetablePowder": "Dehydrated vegetable powder"
   },
-  "disclaimer": "**El MOQ, términos de envío y precios pueden acordarse según nuestra discusión.**",
+  "disclaimer": "Shipping terms and pricing are agreed in discussion. There is no minimum order.",
   "noResults": "No se encontraron productos en esta categoría.",
   "badges": {
     "wholesale": "Precios mayoristas",
