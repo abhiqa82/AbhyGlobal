@@ -62,7 +62,7 @@
     "tools": "工具/平台",
     "commRow": "沟通",
     "commDetails": "每日更新、每周审查、里程碑通知、问题警报",
-    "commTools": "WhatsApp、电子邮件、Zoom",
+    "commTools": "WhatsApp、电子邮件、Zoom、Slack、Teams",
     "trackRow": "跟踪",
     "trackDetails": "货运仪表板、里程碑跟踪、状态更新、进度监控",
     "trackTools": "Excel/Google表格",

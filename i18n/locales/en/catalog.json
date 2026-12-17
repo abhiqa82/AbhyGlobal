@@ -1,8 +1,8 @@
 {
   "pageTitle": "Product Catalog",
   "header": {
-    "title": "Product Catalog",
-    "subtitle": "Premium Quality Export Products from India at wholesale prices."
+    "title": "Herbal and Vegetable Powder Exporter from India",
+    "subtitle": "ABHY Global in Mumbai exports Triphala, dehydrated herbal powders, and dehydrated vegetable powders. There is no minimum order. Request a quote."
   },
   "filters": {
     "all": "All Products",
@@ -11,17 +11,18 @@
     "ayurvedic": "Ayurvedic Products",
     "dehydratedFruitPowder": "Dehydrated fruit products",
     "dehydratedHerbalPowder": "Dehydrated herbal powder",
+    "dehydratedVegetablePowder": "Dehydrated vegetable powder",
     "readyToEat": "Ready to Eat",
     "readyToCook": "Ready to Cook",
     "others": "Others"
   },
-  "disclaimer": "**MOQ, Shipping terms and pricing can be agreed based on our discussion.**",
+  "disclaimer": "Shipping terms and pricing are agreed in discussion. There is no minimum order.",
   "noResults": "No products found in this category.",
   "shuddhaSattva": {
     "spotlightTitle": "New: Shuddha Sattva — Nature with Purity",
     "spotlightLead": "ABHY Global is the parent company. Shuddha Sattva is our retail brand for herbal powders and natural dehydrated fruit.",
     "spotlightBody": "Shuddha Sattva brings you 100 gm packs of Premium Moringa Powder, Premium Seedless Amla Powder, Premium ABC Powder (Apple, Beetroot, Carrot), and Khatta Meetha dehydrated fruit snacks — positioned for purity: no preservatives, no artificial colours, single-ingredient powders where applicable, and FSSAI-compliant, lab-tested quality aligned with how we supply global buyers.",
-    "courierNote": "We also courier outside India: minimum 1 kg (mixed products are fine), with courier charges starting at ₹1000. Payment through Bank transfer option available. WhatsApp us:",
+    "courierNote": "There is no minimum order. If the quantity is under 1 kg, we ship the actual Shuddha Sattva packs. Courier charges start at ₹1000. Payment through bank transfer is available. WhatsApp us:",
     "spotlightLinkLabel": "Explore Shuddha Sattva — shuddhasattva.com",
     "imageAlt": "Shuddha Sattva lineup: Moringa, Amla, ABC herbal powders and Khatta Meetha dehydrated fruit — Nature with Purity, a unit of ABHY Global"
   },
@@ -37,6 +38,7 @@
     "ayurvedic": "Ayurvedic Products",
     "dehydratedFruitPowder": "Dehydrated fruit products",
     "dehydratedHerbalPowder": "Dehydrated herbal powder",
+    "dehydratedVegetablePowder": "Dehydrated vegetable powder",
     "readyToEat": "Ready to Eat",
     "readyToCook": "Ready to Cook",
     "others": "Others"
@@ -229,6 +231,46 @@
       "spec4": "100% Pure, Single Ingredient",
       "spec5": "FSSAI Certified",
       "spec6": "Bulk Export Ready"
+    },
+    "tulsiPowder": {
+      "title": "Organic Tulsi Powder",
+      "description": "Organic tulsi (holy basil) leaf powder for tea, kadha, and cooking. Shade-dried and stone-ground. Single ingredient, with no additives, fillers, or preservatives. Food-grade powder from India for export. FSSAI details are printed on the pack.",
+      "spec1": "Organic tulsi (holy basil) leaf",
+      "spec2": "Shade-dried and stone-ground",
+      "spec3": "Single ingredient",
+      "spec4": "No additives, fillers, or preservatives",
+      "spec5": "For tea, kadha, and cooking",
+      "spec6": "FSSAI details on the pack"
+    },
+    "wheatgrassPowder": {
+      "title": "Organic Wheatgrass Powder",
+      "description": "Organic wheatgrass powder from dried young wheat grass, for water, buttermilk, or a smoothie. Single ingredient, with no additives. This is the dried grass, not wheatgrass juice powder. It comes from the wheat plant and is not described as gluten-free. Food-grade powder from India for export. FSSAI details are printed on the pack.",
+      "spec1": "Organic dried young wheat grass",
+      "spec2": "Single ingredient, no additives",
+      "spec3": "For water, chaas, or a smoothie",
+      "spec4": "Dried grass, not juice powder",
+      "spec5": "From the wheat plant; not described as gluten-free",
+      "spec6": "FSSAI details on the pack"
+    },
+    "spirulinaPowder": {
+      "title": "Natural Spirulina Powder",
+      "description": "Natural spirulina powder for a smoothie or a savoury drink. The taste is strong, so start with a small amount. This listing is labelled natural, not organic. It is a kitchen powder, not a medicine. FSSAI details are printed on the jar.",
+      "spec1": "Natural spirulina powder",
+      "spec2": "Labelled natural, not organic",
+      "spec3": "For smoothies and savoury drinks",
+      "spec4": "Strong taste; start with a small amount",
+      "spec5": "Kitchen powder, not a medicine",
+      "spec6": "FSSAI details on the jar"
+    },
+    "spinachPowder": {
+      "title": "Organic Spinach Powder",
+      "description": "Organic spinach (palak) leaf powder for cooking. Single ingredient, with no added colours, flavours, or preservatives. Food-grade powder from India for export. FSSAI details are printed on the pack.",
+      "spec1": "Organic spinach (palak) leaf",
+      "spec2": "Single ingredient",
+      "spec3": "No added colours, flavours, or preservatives",
+      "spec4": "For roti, paratha, dal, and gravies",
+      "spec5": "Food-grade powder",
+      "spec6": "FSSAI details on the pack"
     },
     "abcPowder": {
       "title": "ABC Powder (Apple + Beetroot + Carrot)",

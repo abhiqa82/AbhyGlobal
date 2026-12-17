@@ -62,7 +62,7 @@
     "tools": "Outils/Plateforme",
     "commRow": "Communication",
     "commDetails": "Mises à jour quotidiennes, revues hebdomadaires, notifications de jalons, alertes de problèmes",
-    "commTools": "WhatsApp, Email, Zoom",
+    "commTools": "WhatsApp, Email, Zoom, Slack, Teams",
     "trackRow": "Suivi",
     "trackDetails": "Tableau de bord des expéditions, suivi des jalons, mises à jour de statut, surveillance des progrès",
     "trackTools": "Excel/Google Sheets",

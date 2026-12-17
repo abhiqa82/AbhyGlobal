@@ -62,7 +62,7 @@
     "tools": "टूल/प्लेटफॉर्म",
     "commRow": "संचार",
     "commDetails": "दैनिक अपडेट, साप्ताहिक समीक्षा, माइलस्टोन सूचनाएं, समस्या अलर्ट",
-    "commTools": "WhatsApp, ईमेल, Zoom",
+    "commTools": "WhatsApp, ईमेल, Zoom, Slack, Teams",
     "trackRow": "ट्रैकिंग",
     "trackDetails": "शिपमेंट डैशबोर्ड, माइलस्टोन ट्रैकिंग, स्थिति अपडेट, प्रगति निगरानी",
     "trackTools": "Excel/Google Sheets",

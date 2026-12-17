@@ -412,7 +412,7 @@
                 if (response.status === 200) {
                     // Track form submission as conversion event in Google Analytics
                     const productInterest = validation.formData.productInterest || 'Not specified';
-                    const formLocation = window.location.pathname === '/services.html' ? 'Services Page' : 'Homepage';
+                    const formLocation = 'About Page';
                     trackGAEvent('form_submission', 'Contact Form', `${formLocation} - ${productInterest}`, 1);
                     
                     showNotification('Thank you! Your message has been sent successfully. We\'ll contact you soon.', 'success');

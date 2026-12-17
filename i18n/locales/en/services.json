@@ -62,7 +62,7 @@
     "tools": "Tools/Platform",
     "commRow": "Communication",
     "commDetails": "Daily updates, weekly reviews, milestone notifications, issue alerts",
-    "commTools": "WhatsApp, Email, Zoom",
+    "commTools": "WhatsApp, Email, Zoom, Slack, Teams",
     "trackRow": "Tracking",
     "trackDetails": "Shipment dashboard, milestone tracking, status updates, progress monitoring",
     "trackTools": "Excel/Google Sheets",

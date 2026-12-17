@@ -62,7 +62,7 @@
     "tools": "Herramientas/Plataforma",
     "commRow": "Comunicación",
     "commDetails": "Actualizaciones diarias, revisiones semanales, notificaciones de hitos, alertas de problemas",
-    "commTools": "WhatsApp, Email, Zoom",
+    "commTools": "WhatsApp, Email, Zoom, Slack, Teams",
     "trackRow": "Seguimiento",
     "trackDetails": "Panel de envíos, seguimiento de hitos, actualizaciones de estado, monitoreo de progreso",
     "trackTools": "Excel/Google Sheets",
